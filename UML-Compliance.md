@@ -1,0 +1,2 @@
+# Unsupported UML state machine constructs
+* **Do activities**: do activities start processing on state entry and either stop when the action is complete or continue until the state is exited. These are not supported as it would require state.cs to implement threads to control the do activity processing which may cause conflict with any other threading model in the user code. As a work-around, users can simulate a do activity by starting a task in a state's on entry activity and cancelling it in the state's exit activity.  
