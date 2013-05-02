@@ -7,11 +7,11 @@ When an message is passed into a node (region or state) for processing, the foll
 2. A state will look at its outbound transitions an look for a transition where the type of the message matches the template parameter of the transition and the transitions guard evaluates true (or is null). If one is found it it executed (see transition execution below), if not the message is delegated to all child regions for potential execution; if more than one transition is found, the state machine is considered ill-formed and an exception is thrown (see [transaction management](Transaction Management) for behaviour).
 
 ## Transition execution
-Assuming that a state machine is a tree made up of layers of alternating regions and states, 
-
+A hierarchical state machine can be viewed as a tree made up of alternating layers regions and states.
 ![Layers](https://raw.github.com/steelbreeze/state.cs/master/images/statemachineandtree.png)
+This diagram shows a controller for a cassette player, and the tree shows the states and regions in tree form. Note that there are default regions not shown on the diagram.
 
-then the execution of a transition between source and target vertices always follows these three simple rules:
+Given this view of state machines, the execution of a transition between source and target vertices always follows these three simple rules:
 
 1. Find the lowest common ancestor node between the source and target vertices in the tree; exit source ancestry from below the common ancestor; perform and transition effects; enter the target ancestry from below the common ancestor.
 
