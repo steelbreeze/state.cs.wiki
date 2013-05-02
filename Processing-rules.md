@@ -9,7 +9,7 @@ When an message is passed into a node (region or state) for processing, the foll
 ## Transition execution
 Assuming that a state machine is a tree made up of layers of alternating regions and states, 
 
-![Layers](master/images/statemachineandtree.png)
+![Layers](https://raw.github.com/steelbreeze/state.cs/master/images/statemachineandtree.png)
 
 then the execution of a transition between source and target vertices always follows these three simple rules:
 
