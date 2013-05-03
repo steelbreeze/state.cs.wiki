@@ -1,4 +1,3 @@
-## Steelbreeze.Behavior Namespace
 The **Steelbreeze.Behavior** namespace contains all the fundamental classes and base classes for state.cs. 
 
 
