@@ -13,7 +13,7 @@ System.Object<br/>
 ## Properties
 |Name|Description|
 |----|-----------|
-|IsActive| |
+|IsActive|Gets a Boolean value that indicates whether the FinalState is currently active (entered, but not exited). (Inherited from [StateBase](StateBase Class)|
 |Name| |
 |Parent| |
 
