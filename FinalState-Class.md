@@ -13,20 +13,20 @@ System.Object<br/>
 ## Constructors
 |Name|Description|
 |----|-----------|
-|FinalState( Region, String)|Initialises a new instance of the **FinalState** class.|
+|FinalState( Region, String )|Initialises a new instance of the **FinalState** class.|
 
 ## Properties
 |Name|Description|
 |----|-----------|
 |IsActive|Gets a Boolean value that indicates whether the FinalState is currently active (entered, but not exited). (Inherited from [StateBase](StateBase Class)|
-|Name| |
-|Parent| |
+|Name|Gets the name of the FinalState. (Inherited from [StateBase](StateBase Class)|
+|Parent|Gets the parent [Region](Region Class) of the FinalState. (Inherited from [Vertex](Vertex Class)|
 
 ## Methods
 |Name|Description|
 |----|-----------|
-|Accept&lt;TContext&gt;| |
-|Process| |
+|Accept&lt;TContext&gt;( Visitor, TContext )|Accepts a [Visitor](Visitor Class) object (implementation of the Visitor Pattern).|
+|Process( Object, ITransaction )|Attempts to process a message. Note that as FinalStates do not have outgoing transitions this will return false. (Inherited from [StateBase](StateBase Class)|
 
 ## Remarks
 When the parent [region](Region Class) reaches a FinalState, it indicates that the region is 'completed' as there can be no outgoing transitions from a FinalState.
