@@ -13,7 +13,7 @@ The **Steelbreeze.Behavior** namespace contains all the fundamental classes and 
 |[State](State)| States are the fundamental building block of a state machine; they represent a condition or situation during the life of an object.|
 |[TransactionManager](TransactionManager)|Common class to hold transaction factories.|
 |[Transition](Transition)|A completion transition between vertices.|
-|[Transition < TMessage > ](Transition_TMessage)|A transition triggered by an event.|
+|[Transition&lt;TMessage&gt; ](Transition_TMessage)|A transition triggered by an event.|
 |[Visitor](Visitor)|An implementation of the visitor pattern; may be subclasses to create custom visitors.|
 |[XMLSerializer](XMLSerializer)|Serializes a state machine.|
 |[XMLDeserializer](XMLDeserializer)|Deserializes a state machine.|
