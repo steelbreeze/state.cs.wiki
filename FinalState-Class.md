@@ -18,15 +18,15 @@ System.Object<br/>
 ## Properties
 |Name|Description|
 |----|-----------|
-|IsActive|Gets a Boolean value that indicates whether the FinalState is currently active (entered, but not exited). (Inherited from [StateBase](StateBase Class)|
-|Name|Gets the name of the FinalState. (Inherited from [StateBase](StateBase Class)|
-|Parent|Gets the parent [Region](Region Class) of the FinalState. (Inherited from [Vertex](Vertex Class)|
+|IsActive|Gets a Boolean value that indicates whether the FinalState is currently active (entered, but not exited). (Inherited from [StateBase](StateBase Class))|
+|Name|Gets the name of the FinalState. (Inherited from [StateBase](StateBase Class))|
+|Parent|Gets the parent [Region](Region Class) of the FinalState. (Inherited from [Vertex](Vertex Class))|
 
 ## Methods
 |Name|Description|
 |----|-----------|
 |Accept&lt;TContext&gt;(&nbsp;Visitor,&nbsp;TContext&nbsp;)|Accepts a [Visitor](Visitor Class) object (implementation of the Visitor Pattern).|
-|Process(&nbsp;Object,&nbsp;ITransaction&nbsp;)|Attempts to process a message. Note that as FinalStates do not have outgoing transitions this will return false. (Inherited from [StateBase](StateBase Class)|
+|Process(&nbsp;Object,&nbsp;ITransaction&nbsp;)|Attempts to process a message. Note that as FinalStates do not have outgoing transitions this will return false. (Inherited from [StateBase](StateBase Class))|
 
 ## Remarks
 When the parent [region](Region Class) reaches a FinalState, it indicates that the region is 'completed' as there can be no outgoing transitions from a FinalState.
