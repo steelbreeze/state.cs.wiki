@@ -26,7 +26,7 @@ System.Object<br/>
 |Name|Description|
 |----|-----------|
 |Accept&lt;TContext&gt;(&nbsp;[Visitor](Visitor Class),&nbsp;TContext&nbsp;)|Accepts a [Visitor](Visitor Class) object (implementation of the Visitor Pattern).|
-|Process(&nbsp;Object,&nbsp;{ITransaction](ITransaction Interface)&nbsp;)|Attempts to process a message. Note that as FinalStates do not have outgoing transitions this will return false. (Inherited from [StateBase](StateBase Class))|
+|Process(&nbsp;Object,&nbsp;[ITransaction](ITransaction Interface)&nbsp;)|Attempts to process a message. Note that as FinalStates do not have outgoing transitions this will return false. (Inherited from [StateBase](StateBase Class))|
 
 ## Remarks
 When the parent [region](Region Class) reaches a FinalState, it indicates that the region is 'completed' as there can be no outgoing transitions from a FinalState.
