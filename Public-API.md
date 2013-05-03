@@ -10,6 +10,8 @@ The public API for state.cs exists within the `Steelbreeze.Behavior` namespace a
 
 [PseudoStateKind](PseudoStateKind)
 
+[Region](Region)
+
 [State](State)
 
 [TransactionManager](TransactionManager)
