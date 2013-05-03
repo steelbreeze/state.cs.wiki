@@ -6,7 +6,7 @@ The current stable release is 1.4.3.
 State.cs is a C# implementation of a state machine library that largely follows UML 2 state machine semantics. Given the need to make this an executable model, there are certain features that are not supported, please read [UML compliance](wiki/UML Compliance) for more information.
 
 ## Documentation
-The wiki forms the base of all documentation and covers both the [public API](wiki/Public API) and internal design considerations.
+The wiki forms the base of all documentation and covers both the [public API](wiki/Steelbreeze.Behavior Namespace) and internal design considerations.
 
 ## Versioning
 The versions are in the form {major}.{minor}.{build}
