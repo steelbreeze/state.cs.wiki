@@ -11,15 +11,15 @@ System.Object<br/>
 `public sealed class FinalState : StateBase`
 
 ## Properties
-|Property|Description|
-|-|-|
+|Name|Description|
+|----|-----------|
 |IsActive| |
 |Name| |
 |Parent| |
 
 ## Methods
-|Method|Description|
-|-|-|
+|Name|Description|
+|----|-----------|
 |Accept&lt;TContext&gt;| |
 |Process| |
 
