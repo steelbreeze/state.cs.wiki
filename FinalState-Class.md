@@ -10,6 +10,11 @@ System.Object<br/>
 ## Syntax
 `public sealed class FinalState : StateBase`
 
+## Constructors
+|Name|Description|
+|----|-----------|
+|FinalState( Region, String)|Initialises a new instance of the **FinalState** class.|
+
 ## Properties
 |Name|Description|
 |----|-----------|
