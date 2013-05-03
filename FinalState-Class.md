@@ -11,7 +11,17 @@ System.Object<br/>
 `public sealed class FinalState : StateBase`
 
 ## Properties
+|Property|Description|
+|-|-|
+|IsActive| |
+|Name| |
+|Parent| |
 
 ## Methods
+|Method|Description|
+|-|-|
+|Accept&lt;TContext&gt;| |
+|Process| |
 
 ## Remarks
+When the parent [region](Region Class) reaches a FinalState, it indicates that the region is 'completed' as there can be no outgoing transitions from a FinalState.
