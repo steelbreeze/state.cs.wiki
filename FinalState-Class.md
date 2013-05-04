@@ -7,6 +7,8 @@ System.Object<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Steelbreeze.Behavior.StateBase](StateBase Class)<br/>
 **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Steelbreeze.Behavior.FinalState**
 
+**Namespace**: [Steelbreeze.Behavior](Steelbreeze.Behavior Namespace)
+
 ## Syntax
 `public sealed class FinalState : StateBase`
 
