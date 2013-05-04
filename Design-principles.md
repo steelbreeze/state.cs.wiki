@@ -4,4 +4,6 @@ The design principles for state.cs are as follows:
 
 2. Flexibility: provide a variety of ways to use state.cs without sacrificing performance; from a very simple machine with just one region and a few states, to large hierarchical machines with orthogonal regions.
 
-3. Assume the user of state.cs knows what they are doing; do not write overly defensive code to protect those that do not.
+3. Pay for what you use; while state.cs can handle complex state machines, small simple state machines should not pay the price (in performance terms) for this capability.
+
+4. Assume the user of state.cs knows what they are doing; do not write overly defensive code to protect those that do not.
