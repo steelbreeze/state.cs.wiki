@@ -7,3 +7,5 @@ The design principles for state.cs are as follows:
 3. Pay for what you use; while state.cs can handle complex state machines, small simple state machines should not pay the price (in performance terms) for this capability.
 
 4. Assume the user of state.cs knows what they are doing; do not write overly defensive code to protect those that do not.
+
+5. The code should not depend upon anything other than the .NET framework.
