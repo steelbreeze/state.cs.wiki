@@ -23,3 +23,4 @@ The **Steelbreeze.Behavior** namespace contains all the fundamental classes and 
 | Interface | Description |
 |-----------|-------------|
 |[ITransaction](ITransaction Interface)|The interface required for transactions.|
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/837a719cc38ffa18e895dc5f8f72768e "githalytics.com")](http://githalytics.com/steelbreeze/state.cs)
