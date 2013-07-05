@@ -9,3 +9,4 @@ The design principles for state.cs are as follows:
 4. Assume the user of state.cs knows what they are doing; do not write overly defensive code to protect those that do not.
 
 5. The code should not depend upon anything other than the .NET framework.
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/837a719cc38ffa18e895dc5f8f72768e "githalytics.com")](http://githalytics.com/steelbreeze/state.cs)
