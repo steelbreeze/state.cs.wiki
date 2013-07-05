@@ -22,3 +22,4 @@ Given this view of state machines, the execution of a transition between source 
 Note: an internal transition does not have a target vertex defined, so only the transition effect is called.
 
 The common ancestor of a pair of vertices is fixed at initialisation time, therefore the steps in #1 above a known at initialisation time, therefore, these steps are derived while constructing the transition and cached for future use. This is a key contributor to the performance of state.cs.
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/837a719cc38ffa18e895dc5f8f72768e "githalytics.com")](http://githalytics.com/steelbreeze/state.cs)
