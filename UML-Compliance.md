@@ -28,3 +28,4 @@ This page summarises the support for UML 2 behavioural state machines in state.c
 * **Terminate pseudo state kind**: only unsupported as I've yet to design a good implementation for it. As a work-around, a transition in the top-level region to a final state will achieve a similar result.
 * **TimeEvent**: timed events would require threading and scheduling which may conflict with user threading and scheduling.
 * **ConnectionPointReference**: this is required in UML to facilitate entry and exit point pseudo states and sub-machine states; the implementation of state.cs supports these capabilities without the need for ConnectionPointReference.
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/837a719cc38ffa18e895dc5f8f72768e "githalytics.com")](http://githalytics.com/steelbreeze/state.cs)
