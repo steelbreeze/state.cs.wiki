@@ -7,3 +7,4 @@ An alternative built-in null transaction class is available for high performance
 `TransactionManager.Default = TransactionManager.Null`
 
 Finally, you can create your own transaction implementations to participate in your own transaction management strategy. These can be set as the default transaction behaviour or be passed in to the Initialise or Process methods as appropriate.
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/837a719cc38ffa18e895dc5f8f72768e "githalytics.com")](http://githalytics.com/steelbreeze/state.cs)
